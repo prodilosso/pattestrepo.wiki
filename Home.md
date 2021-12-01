@@ -1,4 +1,4 @@
-
+![pat rod tech comm logo](pattestrepo/pat rod tech comm logo.JPG)
 # Patricia Rodilosso Consulting 
 # Portfolio of Technical Writing
 
