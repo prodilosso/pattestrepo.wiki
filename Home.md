@@ -1,5 +1,6 @@
-![pat rod tech comm logo](pattestrepo/pat rod tech comm logo.JPG)
-![pat rod tech comm logo](https://github.com/prodilosso/pattestrepo/blob/master/pat%20rod%20tech%20comm%20logo.JPG)
+
+<a href="url"><img src="http://github.com/prodilosso/pattestrepo/blob/master/pat%20rod%20tech%20comm%20logo.JPG" align="left" height="48" width="48" ></a>
+
 # Patricia Rodilosso Consulting 
 # Portfolio of Technical Writing
 
