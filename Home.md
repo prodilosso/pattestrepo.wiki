@@ -1,5 +1,5 @@
 
-<img src="https://github.com/your_image.png" alt="Your image title" width="250"/>
+<img src="https://github.com/prodilosso/pattestrepo/blob/master/pat%20rod%20tech%20comm%20logo.JPG" alt="Pat Rod Logo" width="250"/>
 
 # Patricia Rodilosso Consulting 
 # Portfolio of Technical Writing
