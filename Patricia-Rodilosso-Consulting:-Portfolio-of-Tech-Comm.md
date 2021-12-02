@@ -10,7 +10,7 @@
 
 ## Help Files
 
-# Business and Project Management Documenta tion
+# Business and Project Management Documentation
 
 ## Statement of Work
 
