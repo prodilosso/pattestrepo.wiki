@@ -1,7 +1,7 @@
 
 <img src="https://github.com/prodilosso/pattestrepo/blob/master/pat%20rod%20tech%20comm%20logo.JPG" align="center" alt="Pat Rod Logo" width="200" >
 
-[patricia@rodilosso.net](mailto: patricia@rodilosso.net)
+[patricia@rodilosso.net](mailto:patricia@rodilosso.net)
 
 ## Software Requirements Specifications
 
