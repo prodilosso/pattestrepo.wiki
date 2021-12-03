@@ -1,6 +1,4 @@
-this is an example of software requirements specification
+this is an example of software requirements specification <br>
 https://youtu.be/Gj4lytKMhtM
-
-<a href="https://youtu.be/Gj4lytKMhtM">
 
 
